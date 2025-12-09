@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BitsEFClasses/BitsEFClasses.csproj" />
+  <Project Path="BitsTests/BitsTests.csproj" />
+</Solution>
